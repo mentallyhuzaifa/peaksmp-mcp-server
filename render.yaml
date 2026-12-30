@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: peaksmp-mcp
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: PTERO_PANEL_URL
+        value: https://panel.arvyds.cloud
+      - key: PTERO_SERVER_ID
+        value: 91a39e53
+      - key: PTERO_API_KEY
+        sync: false
